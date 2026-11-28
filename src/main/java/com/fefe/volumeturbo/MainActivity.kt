@@ -40,7 +40,7 @@ class MainActivity : Activity() {
                 stopService(Intent(this, BoostService::class.java))
             } else {
                 startForegroundService(
-                    Intent(this, BoostService::class.java).putExtra("gain", p * 15)
+                    Intent(this, BoostService::class.java).putExtra("gain", p * 30)
                 )
             }
         }
